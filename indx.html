@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Designer Portfolio</title>
+
+<style>
+    *{
+        margin:0;
+        padding:0;
+        box-sizing:border-box;
+        font-family:Arial, sans-serif;
+    }
+
+    body{
+        background:#0f172a;
+        color:white;
+    }
+
+    header{
+        height:100vh;
+        display:flex;
+        justify-content:center;
+        align-items:center;
+        text-align:center;
+        background:linear-gradient(135deg,#2563eb,#7c3aed);
+    }
+
+    .hero h1{
+        font-size:60px;
+        margin-bottom:20px;
+    }
+
+    .hero p{
+        font-size:22px;
+        margin-bottom:30px;
+    }
+
+    .btn{
+        padding:15px 35px;
+        background:white;
+        color:#2563eb;
+        border:none;
+        border-radius:30px;
+        font-size:18px;
+        cursor:pointer;
+        transition:0.3s;
+    }
+
+    .btn:hover{
+        background:#e2e8f0;
+        transform:scale(1.05);
+    }
+
+    section{
+        padding:80px 10%;
+    }
+
+    h2{
+        text-align:center;
+        margin-bottom:40px;
+        font-size:40px;
+        color:#60a5fa;
+    }
+
+    .cards{
+        display:grid;
+        grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+        gap:25px;
+    }
+
+    .card{
+        background:#1e293b;
+        padding:30px;
+        border-radius:20px;
+        transition:0.4s;
+    }
+
+    .card:hover{
+        transform:translateY(-10px);
+        background:#334155;
+    }
+
+    .card h3{
+        margin-bottom:15px;
+        color:#38bdf8;
+    }
+
+    footer{
+        text-align:center;
+        padding:30px;
+        background:#020617;
+        color:#94a3b8;
+    }
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="hero">
+        <h1>WEB DESIGNER</h1>
+        <p>Креативдүү жана заманбап веб сайттар</p>
+        <button class="btn">Портфолио</button>
+    </div>
+</header>
+
+<section>
+    <h2>Менин Кызматтарым</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>UI/UX Design</h3>
+            <p>Колдонуучуга ыңгайлуу жана кооз интерфейс түзүү.</p>
+        </div>
+
+        <div class="card">
+            <h3>Responsive Website</h3>
+            <p>Телефон жана компьютер үчүн адаптивдүү сайттар.</p>
+        </div>
+
+        <div class="card">
+            <h3>Animation</h3>
+            <p>CSS анимациялар менен заманбап эффекттер.</p>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Web Designer | Бардык укуктар корголгон</p>
+</footer>
+
+</body>
+</html>
